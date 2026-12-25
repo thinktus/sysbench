@@ -1,1 +1,25 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9Y2tfbmV1dHJhbCBja19ycCBja193cAoKYWxsOiAkKE9CSkVDVFMpCgpja19uZXV0cmFsOiBja19uZXV0cmFsLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19yd2NvaG9ydC5oCgkkKENDKSAkKENGTEFHUykgLW8gY2tfbmV1dHJhbCBja19uZXV0cmFsLmMKCmNrX3JwOiBja19ycC5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfcndjb2hvcnQuaAoJJChDQykgJChDRkxBR1MpIC1vIGNrX3JwIGNrX3JwLmMKCmNrX3dwOiBja193cC5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfcndjb2hvcnQuaAoJJChDQykgJChDRkxBR1MpIC1vIGNrX3dwIGNrX3dwLmMKCmNoZWNrOiBhbGwKCS4vY2tfbmV1dHJhbCBgZXhwciAkKENPUkVTKSAvIDJgIDIgMQoJLi9ja19ycCBgZXhwciAkKENPUkVTKSAvIDJgIDIgMQoJLi9ja193cCBgZXhwciAkKENPUkVTKSAvIDJgIDIgMQoKY2xlYW46CglybSAtcmYgKi5kU1lNICp+ICoubyAkKE9CSkVDVFMpCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9JChQVEhSRUFEX0NGTEFHUykgLURfR05VX1NPVVJDRQo=
+.PHONY: check clean distribution
+
+OBJECTS=ck_neutral ck_rp ck_wp
+
+all: $(OBJECTS)
+
+ck_neutral: ck_neutral.c ../../../include/ck_rwcohort.h
+	$(CC) $(CFLAGS) -o ck_neutral ck_neutral.c
+
+ck_rp: ck_rp.c ../../../include/ck_rwcohort.h
+	$(CC) $(CFLAGS) -o ck_rp ck_rp.c
+
+ck_wp: ck_wp.c ../../../include/ck_rwcohort.h
+	$(CC) $(CFLAGS) -o ck_wp ck_wp.c
+
+check: all
+	./ck_neutral `expr $(CORES) / 2` 2 1
+	./ck_rp `expr $(CORES) / 2` 2 1
+	./ck_wp `expr $(CORES) / 2` 2 1
+
+clean:
+	rm -rf *.dSYM *~ *.o $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

@@ -1,1 +1,17 @@
-LlBIT05ZOiBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9bGF0ZW5jeSB0aHJvdWdocHV0CgphbGw6ICQoT0JKRUNUUykKCmxhdGVuY3k6IGxhdGVuY3kuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2JybG9jay5oCgkkKENDKSAkKENGTEFHUykgLW8gbGF0ZW5jeSBsYXRlbmN5LmMKCnRocm91Z2hwdXQ6IHRocm91Z2hwdXQuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2JybG9jay5oCgkkKENDKSAkKENGTEFHUykgLW8gdGhyb3VnaHB1dCB0aHJvdWdocHV0LmMKCmNsZWFuOgoJcm0gLXJmICouZFNZTSAqLmV4ZSAqfiAqLm8gJChPQkpFQ1RTKQoKaW5jbHVkZSAuLi8uLi8uLi9idWlsZC9yZWdyZXNzaW9ucy5idWlsZApDRkxBR1MrPSQoUFRIUkVBRF9DRkxBR1MpIC1EX0dOVV9TT1VSQ0UK
+.PHONY: clean distribution
+
+OBJECTS=latency throughput
+
+all: $(OBJECTS)
+
+latency: latency.c ../../../include/ck_brlock.h
+	$(CC) $(CFLAGS) -o latency latency.c
+
+throughput: throughput.c ../../../include/ck_brlock.h
+	$(CC) $(CFLAGS) -o throughput throughput.c
+
+clean:
+	rm -rf *.dSYM *.exe *~ *.o $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

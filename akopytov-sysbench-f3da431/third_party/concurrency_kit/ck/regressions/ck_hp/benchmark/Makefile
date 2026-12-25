@@ -1,1 +1,17 @@
-LlBIT05ZOiBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9Zmlmb19sYXRlbmN5IHN0YWNrX2xhdGVuY3kKCmFsbDogJChPQkpFQ1RTKQoKZmlmb19sYXRlbmN5OiBmaWZvX2xhdGVuY3kuYwoJJChDQykgJChDRkxBR1MpIC1vIGZpZm9fbGF0ZW5jeSAuLi8uLi8uLi9zcmMvY2tfaHAuYyBmaWZvX2xhdGVuY3kuYwoKc3RhY2tfbGF0ZW5jeTogc3RhY2tfbGF0ZW5jeS5jCgkkKENDKSAkKENGTEFHUykgLW8gc3RhY2tfbGF0ZW5jeSAuLi8uLi8uLi9zcmMvY2tfaHAuYyBzdGFja19sYXRlbmN5LmMKCmNsZWFuOgoJcm0gLXJmICp+ICoubyAqLmRTWU0gKi5leGUgJChPQkpFQ1RTKQoKaW5jbHVkZSAuLi8uLi8uLi9idWlsZC9yZWdyZXNzaW9ucy5idWlsZApDRkxBR1MrPSQoUFRIUkVBRF9DRkxBR1MpIC1EX0dOVV9TT1VSQ0UK
+.PHONY: clean distribution
+
+OBJECTS=fifo_latency stack_latency
+
+all: $(OBJECTS)
+
+fifo_latency: fifo_latency.c
+	$(CC) $(CFLAGS) -o fifo_latency ../../../src/ck_hp.c fifo_latency.c
+
+stack_latency: stack_latency.c
+	$(CC) $(CFLAGS) -o stack_latency ../../../src/ck_hp.c stack_latency.c
+
+clean:
+	rm -rf *~ *.o *.dSYM *.exe $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

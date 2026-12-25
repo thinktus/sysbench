@@ -1,1 +1,17 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9dmFsaWRhdGUKCmFsbDogJChPQkpFQ1RTKQoKdmFsaWRhdGU6IHZhbGlkYXRlLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19ieXRlbG9jay5oCgkkKENDKSAkKENGTEFHUykgLW8gdmFsaWRhdGUgdmFsaWRhdGUuYwoKY2hlY2s6IGFsbAoJLi92YWxpZGF0ZSAkKENPUkVTKSAxCgpjbGVhbjoKCXJtIC1yZiAqLmRTWU0gKi5leGUgKn4gKi5vICQoT0JKRUNUUykKCmluY2x1ZGUgLi4vLi4vLi4vYnVpbGQvcmVncmVzc2lvbnMuYnVpbGQKQ0ZMQUdTKz0kKFBUSFJFQURfQ0ZMQUdTKSAtRF9HTlVfU09VUkNFCg==
+.PHONY: check clean distribution
+
+OBJECTS=validate
+
+all: $(OBJECTS)
+
+validate: validate.c ../../../include/ck_bytelock.h
+	$(CC) $(CFLAGS) -o validate validate.c
+
+check: all
+	./validate $(CORES) 1
+
+clean:
+	rm -rf *.dSYM *.exe *~ *.o $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

@@ -1,1 +1,34 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9YmFycmllcl9jZW50cmFsaXplZCBiYXJyaWVyX2NvbWJpbmluZyBiYXJyaWVyX2Rpc3NlbWluYXRpb24gYmFycmllcl90b3VybmFtZW50IGJhcnJpZXJfbWNzCgphbGw6ICQoT0JKRUNUUykKCmJhcnJpZXJfY2VudHJhbGl6ZWQ6IGJhcnJpZXJfY2VudHJhbGl6ZWQuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2JhcnJpZXIuaCAuLi8uLi8uLi9zcmMvY2tfYmFycmllcl9jZW50cmFsaXplZC5jCgkkKENDKSAkKENGTEFHUykgLW8gYmFycmllcl9jZW50cmFsaXplZCBiYXJyaWVyX2NlbnRyYWxpemVkLmMgLi4vLi4vLi4vc3JjL2NrX2JhcnJpZXJfY2VudHJhbGl6ZWQuYwoKYmFycmllcl9jb21iaW5pbmc6IGJhcnJpZXJfY29tYmluaW5nLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19iYXJyaWVyLmggLi4vLi4vLi4vc3JjL2NrX2JhcnJpZXJfY29tYmluaW5nLmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBiYXJyaWVyX2NvbWJpbmluZyBiYXJyaWVyX2NvbWJpbmluZy5jIC4uLy4uLy4uL3NyYy9ja19iYXJyaWVyX2NvbWJpbmluZy5jCgpiYXJyaWVyX2Rpc3NlbWluYXRpb246IGJhcnJpZXJfZGlzc2VtaW5hdGlvbi5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfYmFycmllci5oIC4uLy4uLy4uL3NyYy9ja19iYXJyaWVyX2Rpc3NlbWluYXRpb24uYwoJJChDQykgJChDRkxBR1MpIC1vIGJhcnJpZXJfZGlzc2VtaW5hdGlvbiBiYXJyaWVyX2Rpc3NlbWluYXRpb24uYyAuLi8uLi8uLi9zcmMvY2tfYmFycmllcl9kaXNzZW1pbmF0aW9uLmMKCmJhcnJpZXJfdG91cm5hbWVudDogYmFycmllcl90b3VybmFtZW50LmMgLi4vLi4vLi4vaW5jbHVkZS9ja19iYXJyaWVyLmggLi4vLi4vLi4vc3JjL2NrX2JhcnJpZXJfdG91cm5hbWVudC5jCgkkKENDKSAkKENGTEFHUykgLW8gYmFycmllcl90b3VybmFtZW50IGJhcnJpZXJfdG91cm5hbWVudC5jIC4uLy4uLy4uL3NyYy9ja19iYXJyaWVyX3RvdXJuYW1lbnQuYwoKYmFycmllcl9tY3M6IGJhcnJpZXJfbWNzLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19iYXJyaWVyLmggLi4vLi4vLi4vc3JjL2NrX2JhcnJpZXJfbWNzLmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBiYXJyaWVyX21jcyBiYXJyaWVyX21jcy5jIC4uLy4uLy4uL3NyYy9ja19iYXJyaWVyX21jcy5jCgpjaGVjazogYWxsCglyYz0wOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFwKCWZvciBkIGluICQoT0JKRUNUUykgOyBkbyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXAoJCWVjaG8gJCRkOwkJCQkJXAoJCS4vJCRkICQoQ09SRVMpIDEgMSB8fCByYz0xOyAgICAgCQlcCglkb25lOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFwKCWV4aXQgJCRyYwoKY2xlYW46CglybSAtcmYgKi5kU1lNICouZXhlICp+ICoubyAkKE9CSkVDVFMpCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9JChQVEhSRUFEX0NGTEFHUykgLURfR05VX1NPVVJDRQo=
+.PHONY: check clean distribution
+
+OBJECTS=barrier_centralized barrier_combining barrier_dissemination barrier_tournament barrier_mcs
+
+all: $(OBJECTS)
+
+barrier_centralized: barrier_centralized.c ../../../include/ck_barrier.h ../../../src/ck_barrier_centralized.c
+	$(CC) $(CFLAGS) -o barrier_centralized barrier_centralized.c ../../../src/ck_barrier_centralized.c
+
+barrier_combining: barrier_combining.c ../../../include/ck_barrier.h ../../../src/ck_barrier_combining.c
+	$(CC) $(CFLAGS) -o barrier_combining barrier_combining.c ../../../src/ck_barrier_combining.c
+
+barrier_dissemination: barrier_dissemination.c ../../../include/ck_barrier.h ../../../src/ck_barrier_dissemination.c
+	$(CC) $(CFLAGS) -o barrier_dissemination barrier_dissemination.c ../../../src/ck_barrier_dissemination.c
+
+barrier_tournament: barrier_tournament.c ../../../include/ck_barrier.h ../../../src/ck_barrier_tournament.c
+	$(CC) $(CFLAGS) -o barrier_tournament barrier_tournament.c ../../../src/ck_barrier_tournament.c
+
+barrier_mcs: barrier_mcs.c ../../../include/ck_barrier.h ../../../src/ck_barrier_mcs.c
+	$(CC) $(CFLAGS) -o barrier_mcs barrier_mcs.c ../../../src/ck_barrier_mcs.c
+
+check: all
+	rc=0;                                                   \
+	for d in $(OBJECTS) ; do                                \
+		echo $$d;					\
+		./$$d $(CORES) 1 1 || rc=1;     		\
+	done;                                                   \
+	exit $$rc
+
+clean:
+	rm -rf *.dSYM *.exe *~ *.o $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

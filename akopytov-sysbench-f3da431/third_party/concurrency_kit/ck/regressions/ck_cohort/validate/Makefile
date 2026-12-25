@@ -1,1 +1,17 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9dmFsaWRhdGUKCmFsbDogJChPQkpFQ1RTKQoKdmFsaWRhdGU6IHZhbGlkYXRlLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19jb2hvcnQuaAoJJChDQykgJChDRkxBR1MpIC1vIHZhbGlkYXRlIHZhbGlkYXRlLmMKCmNoZWNrOiBhbGwKCS4vdmFsaWRhdGUgYGV4cHIgJChDT1JFUykgLyAyYCAyIDEKCmNsZWFuOgoJcm0gLXJmICouZFNZTSAqLmV4ZSAqfiAqLm8gJChPQkpFQ1RTKQoKaW5jbHVkZSAuLi8uLi8uLi9idWlsZC9yZWdyZXNzaW9ucy5idWlsZApDRkxBR1MrPSQoUFRIUkVBRF9DRkxBR1MpIC1EX0dOVV9TT1VSQ0UK
+.PHONY: check clean distribution
+
+OBJECTS=validate
+
+all: $(OBJECTS)
+
+validate: validate.c ../../../include/ck_cohort.h
+	$(CC) $(CFLAGS) -o validate validate.c
+
+check: all
+	./validate `expr $(CORES) / 2` 2 1
+
+clean:
+	rm -rf *.dSYM *.exe *~ *.o $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

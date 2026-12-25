@@ -1,1 +1,17 @@
-LlBIT05ZOiBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9bGF0ZW5jeSB0aHJvdWdocHV0CgphbGw6ICQoT0JKRUNUUykKCmxhdGVuY3k6IGxhdGVuY3kuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX3J3bG9jay5oIC4uLy4uLy4uL2luY2x1ZGUvY2tfZWxpZGUuaAoJJChDQykgJChDRkxBR1MpIC1vIGxhdGVuY3kgbGF0ZW5jeS5jCgp0aHJvdWdocHV0OiB0aHJvdWdocHV0LmMgLi4vLi4vLi4vaW5jbHVkZS9ja19yd2xvY2suaCAuLi8uLi8uLi9pbmNsdWRlL2NrX2VsaWRlLmgKCSQoQ0MpICQoQ0ZMQUdTKSAtbyB0aHJvdWdocHV0IHRocm91Z2hwdXQuYwoKY2xlYW46CglybSAtcmYgKi5kU1lNICouZXhlICp+ICoubyAkKE9CSkVDVFMpCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9JChQVEhSRUFEX0NGTEFHUykgLURfR05VX1NPVVJDRQo=
+.PHONY: clean distribution
+
+OBJECTS=latency throughput
+
+all: $(OBJECTS)
+
+latency: latency.c ../../../include/ck_rwlock.h ../../../include/ck_elide.h
+	$(CC) $(CFLAGS) -o latency latency.c
+
+throughput: throughput.c ../../../include/ck_rwlock.h ../../../include/ck_elide.h
+	$(CC) $(CFLAGS) -o throughput throughput.c
+
+clean:
+	rm -rf *.dSYM *.exe *~ *.o $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

@@ -1,1 +1,31 @@
-LlBIT05ZOiBjbGVhbgoKYWxsOiBja19wcl9jYXNfNjQgY2tfcHJfZmFzXzY0IGNrX3ByX2Nhc182NF8yIGNrX3ByX2FkZF82NCBja19wcl9mYWFfNjQgY2tfcHJfbmVnXzY0IGZwCgpmcDogZnAuYwoJJChDQykgJChDRkxBR1MpIC1vIGZwIGZwLmMKCmNrX3ByX2Nhc182NF8yOiBja19wcl9jYXNfNjRfMi5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfY2FzXzY0XzIgY2tfcHJfY2FzXzY0XzIuYyAtbG0KCmNrX3ByX2Nhc182NDogY2tfcHJfY2FzXzY0LmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBja19wcl9jYXNfNjQgY2tfcHJfY2FzXzY0LmMgLWxtCgpja19wcl9mYXNfNjQ6IGNrX3ByX2Zhc182NC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfZmFzXzY0IGNrX3ByX2Zhc182NC5jIC1sbQoKY2tfcHJfYWRkXzY0OiBja19wcl9hZGRfNjQuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2FkZF82NCBja19wcl9hZGRfNjQuYyAtbG0KCmNrX3ByX2ZhYV82NDogY2tfcHJfZmFhXzY0LmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBja19wcl9mYWFfNjQgY2tfcHJfZmFhXzY0LmMgLWxtCgpja19wcl9uZWdfNjQ6IGNrX3ByX25lZ182NC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfbmVnXzY0IGNrX3ByX25lZ182NC5jIC1sbQoKY2xlYW46CglybSAtcmYgY2tfcHJfY2FzXzY0IGNrX3ByX2Zhc182NCBja19wcl9jYXNfNjRfMiBja19wcl9hZGRfNjQgXAoJICAgICAgIGNrX3ByX2ZhYV82NCBja19wcl9uZWdfNjQgKi5kU1lNICouZXhlCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9JChQVEhSRUFEX0NGTEFHUykgLURfR05VX1NPVVJDRQo=
+.PHONY: clean
+
+all: ck_pr_cas_64 ck_pr_fas_64 ck_pr_cas_64_2 ck_pr_add_64 ck_pr_faa_64 ck_pr_neg_64 fp
+
+fp: fp.c
+	$(CC) $(CFLAGS) -o fp fp.c
+
+ck_pr_cas_64_2: ck_pr_cas_64_2.c
+	$(CC) $(CFLAGS) -o ck_pr_cas_64_2 ck_pr_cas_64_2.c -lm
+
+ck_pr_cas_64: ck_pr_cas_64.c
+	$(CC) $(CFLAGS) -o ck_pr_cas_64 ck_pr_cas_64.c -lm
+
+ck_pr_fas_64: ck_pr_fas_64.c
+	$(CC) $(CFLAGS) -o ck_pr_fas_64 ck_pr_fas_64.c -lm
+
+ck_pr_add_64: ck_pr_add_64.c
+	$(CC) $(CFLAGS) -o ck_pr_add_64 ck_pr_add_64.c -lm
+
+ck_pr_faa_64: ck_pr_faa_64.c
+	$(CC) $(CFLAGS) -o ck_pr_faa_64 ck_pr_faa_64.c -lm
+
+ck_pr_neg_64: ck_pr_neg_64.c
+	$(CC) $(CFLAGS) -o ck_pr_neg_64 ck_pr_neg_64.c -lm
+
+clean:
+	rm -rf ck_pr_cas_64 ck_pr_fas_64 ck_pr_cas_64_2 ck_pr_add_64 \
+	       ck_pr_faa_64 ck_pr_neg_64 *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

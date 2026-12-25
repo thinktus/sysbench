@@ -1,1 +1,17 @@
-LlBIT05ZOiBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9c2VyaWFsIHBhcmFsbGVsX2J5dGVzdHJpbmcKCmFsbDogJChPQkpFQ1RTKQoKc2VyaWFsOiBzZXJpYWwuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX3Jocy5oIC4uLy4uLy4uL3NyYy9ja19yaHMuYwoJJChDQykgJChDRkxBR1MpIC1vIHNlcmlhbCBzZXJpYWwuYyAuLi8uLi8uLi9zcmMvY2tfcmhzLmMKCnBhcmFsbGVsX2J5dGVzdHJpbmc6IHBhcmFsbGVsX2J5dGVzdHJpbmcuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX3Jocy5oIC4uLy4uLy4uL3NyYy9ja19yaHMuYyAuLi8uLi8uLi9zcmMvY2tfZXBvY2guYwoJJChDQykgJChQVEhSRUFEX0NGTEFHUykgJChDRkxBR1MpIC1vIHBhcmFsbGVsX2J5dGVzdHJpbmcgcGFyYWxsZWxfYnl0ZXN0cmluZy5jIC4uLy4uLy4uL3NyYy9ja19yaHMuYyAuLi8uLi8uLi9zcmMvY2tfZXBvY2guYwoKY2xlYW46CglybSAtcmYgKn4gKi5vICQoT0JKRUNUUykgKi5kU1lNICouZXhlCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9LURfR05VX1NPVVJDRQo=
+.PHONY: clean distribution
+
+OBJECTS=serial parallel_bytestring
+
+all: $(OBJECTS)
+
+serial: serial.c ../../../include/ck_rhs.h ../../../src/ck_rhs.c
+	$(CC) $(CFLAGS) -o serial serial.c ../../../src/ck_rhs.c
+
+parallel_bytestring: parallel_bytestring.c ../../../include/ck_rhs.h ../../../src/ck_rhs.c ../../../src/ck_epoch.c
+	$(CC) $(PTHREAD_CFLAGS) $(CFLAGS) -o parallel_bytestring parallel_bytestring.c ../../../src/ck_rhs.c ../../../src/ck_epoch.c
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=-D_GNU_SOURCE

@@ -1,1 +1,56 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9c2VyaWFsIG1wbmNfcHVzaCBtcG1jX3B1c2ggdXBtY19wdXNoIHNwaW5sb2NrX3B1c2ggc3BpbmxvY2tfZWJfcHVzaCBcCgltcG1jX3BvcCB1cG1jX3BvcCBzcGlubG9ja19wb3Agc3BpbmxvY2tfZWJfcG9wCQkJICAgIFwKCXVwbWNfdHJ5cG9wIG1wbWNfdHJ5cG9wIG1wbWNfdHJ5cGFpcgkJCQkgICAgXAoJbXBtY19wYWlyIHNwaW5sb2NrX3BhaXIgc3BpbmxvY2tfZWJfcGFpciBwdGhyZWFkc19wYWlyCQkgICAgXAoJbXBtY190cnlwdXNoIHVwbWNfdHJ5cHVzaAoKYWxsOiAkKE9CSkVDVFMpCgpjaGVjazogYWxsCgkuL3NlcmlhbAoJLi9tcG1jX3BhaXIgJChDT1JFUykgMSAwCgkuL3VwbWNfdHJ5cG9wICQoQ09SRVMpIDEgMAoJLi9tcG1jX3RyeXBvcCAkKENPUkVTKSAxIDAKCS4vbXBtY190cnlwYWlyICQoQ09SRVMpIDEgMAoJLi9tcG1jX3BvcCAkKENPUkVTKSAxIDAKCS4vdXBtY19wb3AgJChDT1JFUykgMSAwCgkuL21wbmNfcHVzaCAkKENPUkVTKSAxIDAKCS4vbXBtY19wdXNoICQoQ09SRVMpIDEgMAoJLi91cG1jX3B1c2ggJChDT1JFUykgMSAwCgkuL21wbWNfdHJ5cHVzaCAkKENPUkVTKSAxIDAKCS4vdXBtY190cnlwdXNoICQoQ09SRVMpIDEgMAoKc2VyaWFsOiBzZXJpYWwuYwoJJChDQykgJChDRkxBR1MpIC1vIHNlcmlhbCBzZXJpYWwuYwoKbXBtY190cnlwdXNoIHVwbWNfdHJ5cHVzaCBtcG5jX3B1c2ggbXBtY19wdXNoIHVwbWNfcHVzaCBzcGlubG9ja19wdXNoIHNwaW5sb2NrX2ViX3B1c2g6IHB1c2guYwoJJChDQykgLURUUllVUE1DICQoQ0ZMQUdTKSAtbyB1cG1jX3RyeXB1c2ggcHVzaC5jCgkkKENDKSAtRFRSWU1QTUMgJChDRkxBR1MpIC1vIG1wbWNfdHJ5cHVzaCBwdXNoLmMKCSQoQ0MpIC1ETVBOQyAkKENGTEFHUykgLW8gbXBuY19wdXNoIHB1c2guYwoJJChDQykgLURNUE1DICQoQ0ZMQUdTKSAtbyBtcG1jX3B1c2ggcHVzaC5jCgkkKENDKSAtRFVQTUMgJChDRkxBR1MpIC1vIHVwbWNfcHVzaCBwdXNoLmMKCSQoQ0MpIC1EU1BJTkxPQ0sgJChDRkxBR1MpIC1vIHNwaW5sb2NrX3B1c2ggcHVzaC5jCgkkKENDKSAtRFNQSU5MT0NLIC1ERUIgJChDRkxBR1MpIC1vIHNwaW5sb2NrX2ViX3B1c2ggcHVzaC5jCgp1cG1jX3RyeXBvcCBtcG1jX3RyeXBvcCBtcG1jX3BvcCB0cnl1cG1jX3BvcCB1cG1jX3BvcCBzcGlubG9ja19wb3Agc3BpbmxvY2tfZWJfcG9wOiBwb3AuYwoJJChDQykgLURUUllNUE1DICQoQ0ZMQUdTKSAtbyBtcG1jX3RyeXBvcCBwb3AuYwoJJChDQykgLURUUllVUE1DICQoQ0ZMQUdTKSAtbyB1cG1jX3RyeXBvcCBwb3AuYwoJJChDQykgLURNUE1DICQoQ0ZMQUdTKSAtbyBtcG1jX3BvcCBwb3AuYwoJJChDQykgLURVUE1DICQoQ0ZMQUdTKSAtbyB1cG1jX3BvcCBwb3AuYwoJJChDQykgLURTUElOTE9DSyAkKENGTEFHUykgLW8gc3BpbmxvY2tfcG9wIHBvcC5jCgkkKENDKSAtREVCIC1EU1BJTkxPQ0sgJChDRkxBR1MpIC1vIHNwaW5sb2NrX2ViX3BvcCBwb3AuYwoKbXBtY190cnlwYWlyIG1wbWNfcGFpciBzcGlubG9ja19wYWlyIHNwaW5sb2NrX2ViX3BhaXIgcHRocmVhZHNfcGFpcjogcGFpci5jCgkkKENDKSAtRFRSWU1QTUMgJChDRkxBR1MpIC1vIG1wbWNfdHJ5cGFpciBwYWlyLmMKCSQoQ0MpIC1ETVBNQyAkKENGTEFHUykgLW8gbXBtY19wYWlyIHBhaXIuYwoJJChDQykgLURTUElOTE9DSyAkKENGTEFHUykgLW8gc3BpbmxvY2tfcGFpciBwYWlyLmMKCSQoQ0MpIC1ERUIgLURTUElOTE9DSyAkKENGTEFHUykgLW8gc3BpbmxvY2tfZWJfcGFpciBwYWlyLmMKCSQoQ0MpIC1EUFRIUkVBRFMgJChDRkxBR1MpIC1vIHB0aHJlYWRzX3BhaXIgcGFpci5jCgpjbGVhbjoKCXJtIC1yZiAqfiAqLm8gKi5kU1lNICouZXhlICQoT0JKRUNUUykKCmluY2x1ZGUgLi4vLi4vLi4vYnVpbGQvcmVncmVzc2lvbnMuYnVpbGQKQ0ZMQUdTKz0kKFBUSFJFQURfQ0ZMQUdTKSAtRF9HTlVfU09VUkNFCg==
+.PHONY: check clean distribution
+
+OBJECTS=serial mpnc_push mpmc_push upmc_push spinlock_push spinlock_eb_push \
+	mpmc_pop upmc_pop spinlock_pop spinlock_eb_pop			    \
+	upmc_trypop mpmc_trypop mpmc_trypair				    \
+	mpmc_pair spinlock_pair spinlock_eb_pair pthreads_pair		    \
+	mpmc_trypush upmc_trypush
+
+all: $(OBJECTS)
+
+check: all
+	./serial
+	./mpmc_pair $(CORES) 1 0
+	./upmc_trypop $(CORES) 1 0
+	./mpmc_trypop $(CORES) 1 0
+	./mpmc_trypair $(CORES) 1 0
+	./mpmc_pop $(CORES) 1 0
+	./upmc_pop $(CORES) 1 0
+	./mpnc_push $(CORES) 1 0
+	./mpmc_push $(CORES) 1 0
+	./upmc_push $(CORES) 1 0
+	./mpmc_trypush $(CORES) 1 0
+	./upmc_trypush $(CORES) 1 0
+
+serial: serial.c
+	$(CC) $(CFLAGS) -o serial serial.c
+
+mpmc_trypush upmc_trypush mpnc_push mpmc_push upmc_push spinlock_push spinlock_eb_push: push.c
+	$(CC) -DTRYUPMC $(CFLAGS) -o upmc_trypush push.c
+	$(CC) -DTRYMPMC $(CFLAGS) -o mpmc_trypush push.c
+	$(CC) -DMPNC $(CFLAGS) -o mpnc_push push.c
+	$(CC) -DMPMC $(CFLAGS) -o mpmc_push push.c
+	$(CC) -DUPMC $(CFLAGS) -o upmc_push push.c
+	$(CC) -DSPINLOCK $(CFLAGS) -o spinlock_push push.c
+	$(CC) -DSPINLOCK -DEB $(CFLAGS) -o spinlock_eb_push push.c
+
+upmc_trypop mpmc_trypop mpmc_pop tryupmc_pop upmc_pop spinlock_pop spinlock_eb_pop: pop.c
+	$(CC) -DTRYMPMC $(CFLAGS) -o mpmc_trypop pop.c
+	$(CC) -DTRYUPMC $(CFLAGS) -o upmc_trypop pop.c
+	$(CC) -DMPMC $(CFLAGS) -o mpmc_pop pop.c
+	$(CC) -DUPMC $(CFLAGS) -o upmc_pop pop.c
+	$(CC) -DSPINLOCK $(CFLAGS) -o spinlock_pop pop.c
+	$(CC) -DEB -DSPINLOCK $(CFLAGS) -o spinlock_eb_pop pop.c
+
+mpmc_trypair mpmc_pair spinlock_pair spinlock_eb_pair pthreads_pair: pair.c
+	$(CC) -DTRYMPMC $(CFLAGS) -o mpmc_trypair pair.c
+	$(CC) -DMPMC $(CFLAGS) -o mpmc_pair pair.c
+	$(CC) -DSPINLOCK $(CFLAGS) -o spinlock_pair pair.c
+	$(CC) -DEB -DSPINLOCK $(CFLAGS) -o spinlock_eb_pair pair.c
+	$(CC) -DPTHREADS $(CFLAGS) -o pthreads_pair pair.c
+
+clean:
+	rm -rf *~ *.o *.dSYM *.exe $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

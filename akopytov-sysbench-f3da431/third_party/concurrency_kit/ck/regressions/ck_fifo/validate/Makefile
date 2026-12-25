@@ -1,1 +1,29 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9Y2tfZmlmb19zcHNjIGNrX2ZpZm9fbXBtYyBja19maWZvX3Nwc2NfaXRlcmF0b3IgY2tfZmlmb19tcG1jX2l0ZXJhdG9yCgphbGw6ICQoT0JKRUNUUykKCmNoZWNrOiBhbGwKCS4vY2tfZmlmb19zcHNjICQoQ09SRVMpIDEgNjQwMDAKCS4vY2tfZmlmb19tcG1jICQoQ09SRVMpIDEgMTYwMDAKCS4vY2tfZmlmb19zcHNjX2l0ZXJhdG9yCgkuL2NrX2ZpZm9fbXBtY19pdGVyYXRvcgoKY2tfZmlmb19zcHNjOiBja19maWZvX3Nwc2MuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2ZpZm8uaAoJJChDQykgJChDRkxBR1MpIC1vIGNrX2ZpZm9fc3BzYyBja19maWZvX3Nwc2MuYwoKY2tfZmlmb19tcG1jOiBja19maWZvX21wbWMuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2ZpZm8uaAoJJChDQykgJChDRkxBR1MpIC1vIGNrX2ZpZm9fbXBtYyBja19maWZvX21wbWMuYwoKY2tfZmlmb19zcHNjX2l0ZXJhdG9yOiBja19maWZvX3Nwc2NfaXRlcmF0b3IuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2ZpZm8uaAoJJChDQykgJChDRkxBR1MpIC1vIGNrX2ZpZm9fc3BzY19pdGVyYXRvciBja19maWZvX3Nwc2NfaXRlcmF0b3IuYwoKY2tfZmlmb19tcG1jX2l0ZXJhdG9yOiBja19maWZvX21wbWNfaXRlcmF0b3IuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2ZpZm8uaAoJJChDQykgJChDRkxBR1MpIC1vIGNrX2ZpZm9fbXBtY19pdGVyYXRvciBja19maWZvX21wbWNfaXRlcmF0b3IuYwoKY2xlYW46CglybSAtcmYgKi5kU1lNICouZXhlICp+ICoubyAkKE9CSkVDVFMpCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9JChQVEhSRUFEX0NGTEFHUykgLURfR05VX1NPVVJDRQo=
+.PHONY: check clean distribution
+
+OBJECTS=ck_fifo_spsc ck_fifo_mpmc ck_fifo_spsc_iterator ck_fifo_mpmc_iterator
+
+all: $(OBJECTS)
+
+check: all
+	./ck_fifo_spsc $(CORES) 1 64000
+	./ck_fifo_mpmc $(CORES) 1 16000
+	./ck_fifo_spsc_iterator
+	./ck_fifo_mpmc_iterator
+
+ck_fifo_spsc: ck_fifo_spsc.c ../../../include/ck_fifo.h
+	$(CC) $(CFLAGS) -o ck_fifo_spsc ck_fifo_spsc.c
+
+ck_fifo_mpmc: ck_fifo_mpmc.c ../../../include/ck_fifo.h
+	$(CC) $(CFLAGS) -o ck_fifo_mpmc ck_fifo_mpmc.c
+
+ck_fifo_spsc_iterator: ck_fifo_spsc_iterator.c ../../../include/ck_fifo.h
+	$(CC) $(CFLAGS) -o ck_fifo_spsc_iterator ck_fifo_spsc_iterator.c
+
+ck_fifo_mpmc_iterator: ck_fifo_mpmc_iterator.c ../../../include/ck_fifo.h
+	$(CC) $(CFLAGS) -o ck_fifo_mpmc_iterator ck_fifo_mpmc_iterator.c
+
+clean:
+	rm -rf *.dSYM *.exe *~ *.o $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

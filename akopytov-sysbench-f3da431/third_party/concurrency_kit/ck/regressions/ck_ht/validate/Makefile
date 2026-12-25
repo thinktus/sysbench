@@ -1,1 +1,21 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9c2VyaWFsIHNlcmlhbC5kZWxldGUKCmFsbDogJChPQkpFQ1RTKQoKc2VyaWFsOiBzZXJpYWwuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2h0LmggLi4vLi4vLi4vc3JjL2NrX2h0LmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBzZXJpYWwgc2VyaWFsLmMgLi4vLi4vLi4vc3JjL2NrX2h0LmMKCnNlcmlhbC5kZWxldGU6IHNlcmlhbC5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfaHQuaCAuLi8uLi8uLi9zcmMvY2tfaHQuYwoJJChDQykgJChDRkxBR1MpIC1ESFRfREVMRVRFIC1vIHNlcmlhbC5kZWxldGUgc2VyaWFsLmMgLi4vLi4vLi4vc3JjL2NrX2h0LmMKCmNoZWNrOiBhbGwKCS4vc2VyaWFsCgkuL3NlcmlhbC5kZWxldGUKCmNsZWFuOgoJcm0gLXJmICp+ICoubyAkKE9CSkVDVFMpICouZFNZTSAqLmV4ZQoKaW5jbHVkZSAuLi8uLi8uLi9idWlsZC9yZWdyZXNzaW9ucy5idWlsZApDRkxBR1MrPS1EX0dOVV9TT1VSQ0UK
+.PHONY: check clean distribution
+
+OBJECTS=serial serial.delete
+
+all: $(OBJECTS)
+
+serial: serial.c ../../../include/ck_ht.h ../../../src/ck_ht.c
+	$(CC) $(CFLAGS) -o serial serial.c ../../../src/ck_ht.c
+
+serial.delete: serial.c ../../../include/ck_ht.h ../../../src/ck_ht.c
+	$(CC) $(CFLAGS) -DHT_DELETE -o serial.delete serial.c ../../../src/ck_ht.c
+
+check: all
+	./serial
+	./serial.delete
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=-D_GNU_SOURCE

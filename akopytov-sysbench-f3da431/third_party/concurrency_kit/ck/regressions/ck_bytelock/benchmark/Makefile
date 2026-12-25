@@ -1,1 +1,14 @@
-LlBIT05ZOiBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9bGF0ZW5jeQoKYWxsOiAkKE9CSkVDVFMpCgpsYXRlbmN5OiBsYXRlbmN5LmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBsYXRlbmN5IGxhdGVuY3kuYwoKY2xlYW46CglybSAtcmYgKi5kU1lNICouZXhlICp+ICoubyAkKE9CSkVDVFMpCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9JChQVEhSRUFEX0NGTEFHUykgLURfR05VX1NPVVJDRQo=
+.PHONY: clean distribution
+
+OBJECTS=latency
+
+all: $(OBJECTS)
+
+latency: latency.c
+	$(CC) $(CFLAGS) -o latency latency.c
+
+clean:
+	rm -rf *.dSYM *.exe *~ *.o $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

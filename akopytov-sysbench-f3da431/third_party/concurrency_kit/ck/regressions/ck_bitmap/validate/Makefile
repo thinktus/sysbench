@@ -1,1 +1,17 @@
-LlBIT05ZOiBjaGVjayBjbGVhbgoKT0JKRUNUUz1zZXJpYWwKCmFsbDogJChPQkpFQ1RTKQoKc2VyaWFsOiBzZXJpYWwuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2JpdG1hcC5oCgkkKENDKSAkKENGTEFHUykgLW8gc2VyaWFsIHNlcmlhbC5jCgpjbGVhbjoKCXJtIC1yZiAqfiAqLm8gJChPQkpFQ1RTKSAqLmRTWU0gKi5leGUKCmNoZWNrOiBhbGwKCS4vc2VyaWFsCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9LURfR05VX1NPVVJDRQo=
+.PHONY: check clean
+
+OBJECTS=serial
+
+all: $(OBJECTS)
+
+serial: serial.c ../../../include/ck_bitmap.h
+	$(CC) $(CFLAGS) -o serial serial.c
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+check: all
+	./serial
+
+include ../../../build/regressions.build
+CFLAGS+=-D_GNU_SOURCE

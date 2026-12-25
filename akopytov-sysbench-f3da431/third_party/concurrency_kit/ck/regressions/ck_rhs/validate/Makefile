@@ -1,1 +1,17 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9c2VyaWFsCgphbGw6ICQoT0JKRUNUUykKCnNlcmlhbDogc2VyaWFsLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19yaHMuaCAuLi8uLi8uLi9zcmMvY2tfcmhzLmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBzZXJpYWwgc2VyaWFsLmMgLi4vLi4vLi4vc3JjL2NrX3Jocy5jCgpjaGVjazogYWxsCgkuL3NlcmlhbAoKY2xlYW46CglybSAtcmYgKn4gKi5vICQoT0JKRUNUUykgKi5kU1lNICouZXhlCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9LURfR05VX1NPVVJDRQo=
+.PHONY: check clean distribution
+
+OBJECTS=serial
+
+all: $(OBJECTS)
+
+serial: serial.c ../../../include/ck_rhs.h ../../../src/ck_rhs.c
+	$(CC) $(CFLAGS) -o serial serial.c ../../../src/ck_rhs.c
+
+check: all
+	./serial
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=-D_GNU_SOURCE

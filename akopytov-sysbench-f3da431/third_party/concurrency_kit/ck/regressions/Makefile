@@ -1,1 +1,128 @@
-RElSPWFycmF5CVwKICAgIGJhY2tvZmYJXAogICAgYmFycmllcglcCiAgICBiaXRtYXAJXAogICAgYnJsb2NrCVwKICAgIGJ5dGVsb2NrCVwKICAgIGNvaG9ydAlcCiAgICBlcG9jaAlcCiAgICBmaWZvCVwKICAgIGhwCQlcCiAgICBocwkJXAogICAgcmhzCQlcCiAgICBodAkJXAogICAgcGZsb2NrCVwKICAgIHByCQlcCiAgICBxdWV1ZQlcCiAgICByaW5nCVwKICAgIHJ3bG9jawlcCiAgICBzd2xvY2sJXAogICAgc2VxdWVuY2UJXAogICAgc3BpbmxvY2sJXAogICAgc3RhY2sJXAogICAgc3dsb2NrCVwKICAgIHRmbG9jawoKLlBIT05ZOiBhbGwgY2xlYW4gY2hlY2sKCmFsbDoKCSQoTUFLRSkgLUMgLi9ja19hcnJheS92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19jb2hvcnQvdmFsaWRhdGUgYWxsCgkkKE1BS0UpIC1DIC4vY2tfY29ob3J0L2JlbmNobWFyayBhbGwKCSQoTUFLRSkgLUMgLi9ja19iaXRtYXAvdmFsaWRhdGUgYWxsCgkkKE1BS0UpIC1DIC4vY2tfYmFja29mZi92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19xdWV1ZS92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19icmxvY2svdmFsaWRhdGUgYWxsCgkkKE1BS0UpIC1DIC4vY2tfaHQvdmFsaWRhdGUgYWxsCgkkKE1BS0UpIC1DIC4vY2tfaHQvYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX2JybG9jay9iZW5jaG1hcmsgYWxsCgkkKE1BS0UpIC1DIC4vY2tfc3BpbmxvY2svdmFsaWRhdGUgYWxsCgkkKE1BS0UpIC1DIC4vY2tfc3BpbmxvY2svYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX2ZpZm8vdmFsaWRhdGUgYWxsCgkkKE1BS0UpIC1DIC4vY2tfZmlmby9iZW5jaG1hcmsgYWxsCgkkKE1BS0UpIC1DIC4vY2tfcHIvdmFsaWRhdGUgYWxsCgkkKE1BS0UpIC1DIC4vY2tfcHIvYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX2hzL2JlbmNobWFyayBhbGwKCSQoTUFLRSkgLUMgLi9ja19ocy92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19yaHMvYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX3Jocy92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19iYXJyaWVyL3ZhbGlkYXRlIGFsbAoJJChNQUtFKSAtQyAuL2NrX2JhcnJpZXIvYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX2J5dGVsb2NrL3ZhbGlkYXRlIGFsbAoJJChNQUtFKSAtQyAuL2NrX2J5dGVsb2NrL2JlbmNobWFyayBhbGwKCSQoTUFLRSkgLUMgLi9ja19lcG9jaC92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19yd2NvaG9ydC92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19yd2NvaG9ydC9iZW5jaG1hcmsgYWxsCgkkKE1BS0UpIC1DIC4vY2tfc2VxdWVuY2UvdmFsaWRhdGUgYWxsCgkkKE1BS0UpIC1DIC4vY2tfc2VxdWVuY2UvYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX3N0YWNrL3ZhbGlkYXRlIGFsbAoJJChNQUtFKSAtQyAuL2NrX3N0YWNrL2JlbmNobWFyayBhbGwKCSQoTUFLRSkgLUMgLi9ja19yaW5nL3ZhbGlkYXRlIGFsbAoJJChNQUtFKSAtQyAuL2NrX3JpbmcvYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX3J3bG9jay92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19yd2xvY2svYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX3RmbG9jay92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja190ZmxvY2svYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX3N3bG9jay92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19zd2xvY2svYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX3BmbG9jay92YWxpZGF0ZSBhbGwKCSQoTUFLRSkgLUMgLi9ja19wZmxvY2svYmVuY2htYXJrIGFsbAoJJChNQUtFKSAtQyAuL2NrX2hwL3ZhbGlkYXRlIGFsbAoJJChNQUtFKSAtQyAuL2NrX2hwL2JlbmNobWFyayBhbGwKCmNsZWFuOgoJJChNQUtFKSAtQyAuL2NrX2FycmF5L3ZhbGlkYXRlIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfcGZsb2NrL3ZhbGlkYXRlIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfcGZsb2NrL2JlbmNobWFyayBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX3RmbG9jay92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX3RmbG9jay9iZW5jaG1hcmsgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19yd2NvaG9ydC92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX3J3Y29ob3J0L2JlbmNobWFyayBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2JhY2tvZmYvdmFsaWRhdGUgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19iaXRtYXAvdmFsaWRhdGUgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19xdWV1ZS92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2NvaG9ydC92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2NvaG9ydC9iZW5jaG1hcmsgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19icmxvY2svdmFsaWRhdGUgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19odC92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2h0L2JlbmNobWFyayBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2hzL3ZhbGlkYXRlIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfaHMvYmVuY2htYXJrIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfcmhzL3ZhbGlkYXRlIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfcmhzL2JlbmNobWFyayBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2JybG9jay9iZW5jaG1hcmsgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19zcGlubG9jay92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX3NwaW5sb2NrL2JlbmNobWFyayBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2ZpZm8vdmFsaWRhdGUgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19maWZvL2JlbmNobWFyayBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX3ByL3ZhbGlkYXRlIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfcHIvYmVuY2htYXJrIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfYmFycmllci92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2JhcnJpZXIvYmVuY2htYXJrIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfYnl0ZWxvY2svdmFsaWRhdGUgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19ieXRlbG9jay9iZW5jaG1hcmsgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19lcG9jaC92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX3NlcXVlbmNlL3ZhbGlkYXRlIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfc2VxdWVuY2UvYmVuY2htYXJrIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfc3RhY2svdmFsaWRhdGUgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19zdGFjay9iZW5jaG1hcmsgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19yaW5nL3ZhbGlkYXRlIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfcmluZy9iZW5jaG1hcmsgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19yd2xvY2svdmFsaWRhdGUgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19yd2xvY2svYmVuY2htYXJrIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfc3dsb2NrL3ZhbGlkYXRlIGNsZWFuCgkkKE1BS0UpIC1DIC4vY2tfc3dsb2NrL2JlbmNobWFyayBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX3BmbG9jay92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX3BmbG9jay9iZW5jaG1hcmsgY2xlYW4KCSQoTUFLRSkgLUMgLi9ja19ocC92YWxpZGF0ZSBjbGVhbgoJJChNQUtFKSAtQyAuL2NrX2hwL2JlbmNobWFyayBjbGVhbgoKY2hlY2s6IGFsbAoJcmM9MDsgCQkJCQkJCVwKCWZvciBkIGluICQoRElSKSA7IGRvCQkJCQlcCgkJZWNobyAiLS0tLVsgVGVzdGluZyAkJGQuLi4uIjsJCQlcCgkJJChNQUtFKSAtQyAuL2NrXyQkZC92YWxpZGF0ZSBjaGVjayB8fCByYz0xOyAJXAoJCWVjaG87CQkJCQkJXAoJZG9uZTsgCQkJCQkJCVwKCWV4aXQgJCRyYwoK
+DIR=array	\
+    backoff	\
+    barrier	\
+    bitmap	\
+    brlock	\
+    bytelock	\
+    cohort	\
+    epoch	\
+    fifo	\
+    hp		\
+    hs		\
+    rhs		\
+    ht		\
+    pflock	\
+    pr		\
+    queue	\
+    ring	\
+    rwlock	\
+    swlock	\
+    sequence	\
+    spinlock	\
+    stack	\
+    swlock	\
+    tflock
+
+.PHONY: all clean check
+
+all:
+	$(MAKE) -C ./ck_array/validate all
+	$(MAKE) -C ./ck_cohort/validate all
+	$(MAKE) -C ./ck_cohort/benchmark all
+	$(MAKE) -C ./ck_bitmap/validate all
+	$(MAKE) -C ./ck_backoff/validate all
+	$(MAKE) -C ./ck_queue/validate all
+	$(MAKE) -C ./ck_brlock/validate all
+	$(MAKE) -C ./ck_ht/validate all
+	$(MAKE) -C ./ck_ht/benchmark all
+	$(MAKE) -C ./ck_brlock/benchmark all
+	$(MAKE) -C ./ck_spinlock/validate all
+	$(MAKE) -C ./ck_spinlock/benchmark all
+	$(MAKE) -C ./ck_fifo/validate all
+	$(MAKE) -C ./ck_fifo/benchmark all
+	$(MAKE) -C ./ck_pr/validate all
+	$(MAKE) -C ./ck_pr/benchmark all
+	$(MAKE) -C ./ck_hs/benchmark all
+	$(MAKE) -C ./ck_hs/validate all
+	$(MAKE) -C ./ck_rhs/benchmark all
+	$(MAKE) -C ./ck_rhs/validate all
+	$(MAKE) -C ./ck_barrier/validate all
+	$(MAKE) -C ./ck_barrier/benchmark all
+	$(MAKE) -C ./ck_bytelock/validate all
+	$(MAKE) -C ./ck_bytelock/benchmark all
+	$(MAKE) -C ./ck_epoch/validate all
+	$(MAKE) -C ./ck_rwcohort/validate all
+	$(MAKE) -C ./ck_rwcohort/benchmark all
+	$(MAKE) -C ./ck_sequence/validate all
+	$(MAKE) -C ./ck_sequence/benchmark all
+	$(MAKE) -C ./ck_stack/validate all
+	$(MAKE) -C ./ck_stack/benchmark all
+	$(MAKE) -C ./ck_ring/validate all
+	$(MAKE) -C ./ck_ring/benchmark all
+	$(MAKE) -C ./ck_rwlock/validate all
+	$(MAKE) -C ./ck_rwlock/benchmark all
+	$(MAKE) -C ./ck_tflock/validate all
+	$(MAKE) -C ./ck_tflock/benchmark all
+	$(MAKE) -C ./ck_swlock/validate all
+	$(MAKE) -C ./ck_swlock/benchmark all
+	$(MAKE) -C ./ck_pflock/validate all
+	$(MAKE) -C ./ck_pflock/benchmark all
+	$(MAKE) -C ./ck_hp/validate all
+	$(MAKE) -C ./ck_hp/benchmark all
+
+clean:
+	$(MAKE) -C ./ck_array/validate clean
+	$(MAKE) -C ./ck_pflock/validate clean
+	$(MAKE) -C ./ck_pflock/benchmark clean
+	$(MAKE) -C ./ck_tflock/validate clean
+	$(MAKE) -C ./ck_tflock/benchmark clean
+	$(MAKE) -C ./ck_rwcohort/validate clean
+	$(MAKE) -C ./ck_rwcohort/benchmark clean
+	$(MAKE) -C ./ck_backoff/validate clean
+	$(MAKE) -C ./ck_bitmap/validate clean
+	$(MAKE) -C ./ck_queue/validate clean
+	$(MAKE) -C ./ck_cohort/validate clean
+	$(MAKE) -C ./ck_cohort/benchmark clean
+	$(MAKE) -C ./ck_brlock/validate clean
+	$(MAKE) -C ./ck_ht/validate clean
+	$(MAKE) -C ./ck_ht/benchmark clean
+	$(MAKE) -C ./ck_hs/validate clean
+	$(MAKE) -C ./ck_hs/benchmark clean
+	$(MAKE) -C ./ck_rhs/validate clean
+	$(MAKE) -C ./ck_rhs/benchmark clean
+	$(MAKE) -C ./ck_brlock/benchmark clean
+	$(MAKE) -C ./ck_spinlock/validate clean
+	$(MAKE) -C ./ck_spinlock/benchmark clean
+	$(MAKE) -C ./ck_fifo/validate clean
+	$(MAKE) -C ./ck_fifo/benchmark clean
+	$(MAKE) -C ./ck_pr/validate clean
+	$(MAKE) -C ./ck_pr/benchmark clean
+	$(MAKE) -C ./ck_barrier/validate clean
+	$(MAKE) -C ./ck_barrier/benchmark clean
+	$(MAKE) -C ./ck_bytelock/validate clean
+	$(MAKE) -C ./ck_bytelock/benchmark clean
+	$(MAKE) -C ./ck_epoch/validate clean
+	$(MAKE) -C ./ck_sequence/validate clean
+	$(MAKE) -C ./ck_sequence/benchmark clean
+	$(MAKE) -C ./ck_stack/validate clean
+	$(MAKE) -C ./ck_stack/benchmark clean
+	$(MAKE) -C ./ck_ring/validate clean
+	$(MAKE) -C ./ck_ring/benchmark clean
+	$(MAKE) -C ./ck_rwlock/validate clean
+	$(MAKE) -C ./ck_rwlock/benchmark clean
+	$(MAKE) -C ./ck_swlock/validate clean
+	$(MAKE) -C ./ck_swlock/benchmark clean
+	$(MAKE) -C ./ck_pflock/validate clean
+	$(MAKE) -C ./ck_pflock/benchmark clean
+	$(MAKE) -C ./ck_hp/validate clean
+	$(MAKE) -C ./ck_hp/benchmark clean
+
+check: all
+	rc=0; 							\
+	for d in $(DIR) ; do					\
+		echo "----[ Testing $$d....";			\
+		$(MAKE) -C ./ck_$$d/validate check || rc=1; 	\
+		echo;						\
+	done; 							\
+	exit $$rc
+

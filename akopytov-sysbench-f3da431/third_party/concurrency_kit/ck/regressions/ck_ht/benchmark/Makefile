@@ -1,1 +1,27 @@
-LlBIT05ZOiBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9c2VyaWFsIHNlcmlhbC5kZWxldGUgcGFyYWxsZWxfYnl0ZXN0cmluZyBwYXJhbGxlbF9ieXRlc3RyaW5nLmRlbGV0ZSBwYXJhbGxlbF9kaXJlY3QKCmFsbDogJChPQkpFQ1RTKQoKc2VyaWFsOiBzZXJpYWwuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2h0LmggLi4vLi4vLi4vc3JjL2NrX2h0LmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBzZXJpYWwgc2VyaWFsLmMgLi4vLi4vLi4vc3JjL2NrX2h0LmMKCnNlcmlhbC5kZWxldGU6IHNlcmlhbC5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfaHQuaCAuLi8uLi8uLi9zcmMvY2tfaHQuYwoJJChDQykgJChDRkxBR1MpIC1ESFRfREVMRVRFIC1vIHNlcmlhbC5kZWxldGUgc2VyaWFsLmMgLi4vLi4vLi4vc3JjL2NrX2h0LmMKCnBhcmFsbGVsX2J5dGVzdHJpbmcuZGVsZXRlOiBwYXJhbGxlbF9ieXRlc3RyaW5nLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19odC5oIC4uLy4uLy4uL3NyYy9ja19odC5jIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgkkKENDKSAkKFBUSFJFQURfQ0ZMQUdTKSAkKENGTEFHUykgLURIVF9ERUxFVEUgLW8gcGFyYWxsZWxfYnl0ZXN0cmluZy5kZWxldGUgcGFyYWxsZWxfYnl0ZXN0cmluZy5jIC4uLy4uLy4uL3NyYy9ja19odC5jIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgpwYXJhbGxlbF9ieXRlc3RyaW5nOiBwYXJhbGxlbF9ieXRlc3RyaW5nLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19odC5oIC4uLy4uLy4uL3NyYy9ja19odC5jIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgkkKENDKSAkKFBUSFJFQURfQ0ZMQUdTKSAkKENGTEFHUykgLW8gcGFyYWxsZWxfYnl0ZXN0cmluZyBwYXJhbGxlbF9ieXRlc3RyaW5nLmMgLi4vLi4vLi4vc3JjL2NrX2h0LmMgLi4vLi4vLi4vc3JjL2NrX2Vwb2NoLmMKCnBhcmFsbGVsX2RpcmVjdDogcGFyYWxsZWxfZGlyZWN0LmMgLi4vLi4vLi4vaW5jbHVkZS9ja19odC5oIC4uLy4uLy4uL3NyYy9ja19odC5jIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgkkKENDKSAkKFBUSFJFQURfQ0ZMQUdTKSAkKENGTEFHUykgLW8gcGFyYWxsZWxfZGlyZWN0IHBhcmFsbGVsX2RpcmVjdC5jIC4uLy4uLy4uL3NyYy9ja19odC5jIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgpjbGVhbjoKCXJtIC1yZiAqfiAqLm8gJChPQkpFQ1RTKSAqLmRTWU0gKi5leGUKCmluY2x1ZGUgLi4vLi4vLi4vYnVpbGQvcmVncmVzc2lvbnMuYnVpbGQKQ0ZMQUdTKz0tRF9HTlVfU09VUkNFCgo=
+.PHONY: clean distribution
+
+OBJECTS=serial serial.delete parallel_bytestring parallel_bytestring.delete parallel_direct
+
+all: $(OBJECTS)
+
+serial: serial.c ../../../include/ck_ht.h ../../../src/ck_ht.c
+	$(CC) $(CFLAGS) -o serial serial.c ../../../src/ck_ht.c
+
+serial.delete: serial.c ../../../include/ck_ht.h ../../../src/ck_ht.c
+	$(CC) $(CFLAGS) -DHT_DELETE -o serial.delete serial.c ../../../src/ck_ht.c
+
+parallel_bytestring.delete: parallel_bytestring.c ../../../include/ck_ht.h ../../../src/ck_ht.c ../../../src/ck_epoch.c
+	$(CC) $(PTHREAD_CFLAGS) $(CFLAGS) -DHT_DELETE -o parallel_bytestring.delete parallel_bytestring.c ../../../src/ck_ht.c ../../../src/ck_epoch.c
+
+parallel_bytestring: parallel_bytestring.c ../../../include/ck_ht.h ../../../src/ck_ht.c ../../../src/ck_epoch.c
+	$(CC) $(PTHREAD_CFLAGS) $(CFLAGS) -o parallel_bytestring parallel_bytestring.c ../../../src/ck_ht.c ../../../src/ck_epoch.c
+
+parallel_direct: parallel_direct.c ../../../include/ck_ht.h ../../../src/ck_ht.c ../../../src/ck_epoch.c
+	$(CC) $(PTHREAD_CFLAGS) $(CFLAGS) -o parallel_direct parallel_direct.c ../../../src/ck_ht.c ../../../src/ck_epoch.c
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=-D_GNU_SOURCE
+

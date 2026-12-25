@@ -1,1 +1,33 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9Y2tfaHBfc3RhY2sgbmJkc19oYXpfdGVzdCBzZXJpYWwgY2tfaHBfZmlmbyBja19ocF9maWZvX2Rvbm5lcgoKYWxsOiAkKE9CSkVDVFMpCgpjaGVjazogYWxsCgkuL3NlcmlhbAoJLi9ja19ocF9zdGFjayAkKENPUkVTKSAxMDAgMQoJLi9ja19ocF9maWZvICQoQ09SRVMpIDEgMTYzODQgMTAwCgkuL25iZHNfaGF6X3Rlc3QgJChDT1JFUykgMTUgMQoJLi9ja19ocF9maWZvX2Rvbm5lciAkKENPUkVTKSAxNjM4NAoKY2tfaHBfc3RhY2s6IC4uLy4uLy4uL3NyYy9ja19ocC5jIGNrX2hwX3N0YWNrLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19ocF9zdGFjay5oCgkkKENDKSAkKENGTEFHUykgLi4vLi4vLi4vc3JjL2NrX2hwLmMgLW8gY2tfaHBfc3RhY2sgY2tfaHBfc3RhY2suYwoKY2tfaHBfZmlmbzogLi4vLi4vLi4vc3JjL2NrX2hwLmMgY2tfaHBfZmlmby5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfaHBfZmlmby5oCgkkKENDKSAkKENGTEFHUykgLi4vLi4vLi4vc3JjL2NrX2hwLmMgLW8gY2tfaHBfZmlmbyBja19ocF9maWZvLmMKCmNrX2hwX2ZpZm9fZG9ubmVyOiAuLi8uLi8uLi9zcmMvY2tfaHAuYyBja19ocF9maWZvX2Rvbm5lci5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfaHBfZmlmby5oCgkkKENDKSAkKENGTEFHUykgLi4vLi4vLi4vc3JjL2NrX2hwLmMgLW8gY2tfaHBfZmlmb19kb25uZXIgY2tfaHBfZmlmb19kb25uZXIuYwoKc2VyaWFsOiAuLi8uLi8uLi9zcmMvY2tfaHAuYyBzZXJpYWwuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2hwX3N0YWNrLmgKCSQoQ0MpICQoQ0ZMQUdTKSAuLi8uLi8uLi9zcmMvY2tfaHAuYyAtbyBzZXJpYWwgc2VyaWFsLmMKCm5iZHNfaGF6X3Rlc3Q6IC4uLy4uLy4uL3NyYy9ja19ocC5jIG5iZHNfaGF6X3Rlc3QuYwoJJChDQykgJChDRkxBR1MpIC4uLy4uLy4uL3NyYy9ja19ocC5jIC1vIG5iZHNfaGF6X3Rlc3QgbmJkc19oYXpfdGVzdC5jCgpjbGVhbjoKCXJtIC1yZiAqfiAqLm8gKi5kU1lNICouZXhlICQoT0JKRUNUUykKCmluY2x1ZGUgLi4vLi4vLi4vYnVpbGQvcmVncmVzc2lvbnMuYnVpbGQKQ0ZMQUdTKz0kKFBUSFJFQURfQ0ZMQUdTKSAtRF9HTlVfU09VUkNFCg==
+.PHONY: check clean distribution
+
+OBJECTS=ck_hp_stack nbds_haz_test serial ck_hp_fifo ck_hp_fifo_donner
+
+all: $(OBJECTS)
+
+check: all
+	./serial
+	./ck_hp_stack $(CORES) 100 1
+	./ck_hp_fifo $(CORES) 1 16384 100
+	./nbds_haz_test $(CORES) 15 1
+	./ck_hp_fifo_donner $(CORES) 16384
+
+ck_hp_stack: ../../../src/ck_hp.c ck_hp_stack.c ../../../include/ck_hp_stack.h
+	$(CC) $(CFLAGS) ../../../src/ck_hp.c -o ck_hp_stack ck_hp_stack.c
+
+ck_hp_fifo: ../../../src/ck_hp.c ck_hp_fifo.c ../../../include/ck_hp_fifo.h
+	$(CC) $(CFLAGS) ../../../src/ck_hp.c -o ck_hp_fifo ck_hp_fifo.c
+
+ck_hp_fifo_donner: ../../../src/ck_hp.c ck_hp_fifo_donner.c ../../../include/ck_hp_fifo.h
+	$(CC) $(CFLAGS) ../../../src/ck_hp.c -o ck_hp_fifo_donner ck_hp_fifo_donner.c
+
+serial: ../../../src/ck_hp.c serial.c ../../../include/ck_hp_stack.h
+	$(CC) $(CFLAGS) ../../../src/ck_hp.c -o serial serial.c
+
+nbds_haz_test: ../../../src/ck_hp.c nbds_haz_test.c
+	$(CC) $(CFLAGS) ../../../src/ck_hp.c -o nbds_haz_test nbds_haz_test.c
+
+clean:
+	rm -rf *~ *.o *.dSYM *.exe $(OBJECTS)
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

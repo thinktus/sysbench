@@ -1,1 +1,57 @@
-LlBIT05ZOiBjaGVjayBjbGVhbgoKYWxsOiBja190aWNrZXQgY2tfbWNzIGNrX2RlYyBja19jYXMgY2tfZmFzIGNrX2NsaCBsaW51eF9zcGlubG9jayBcCiAgICAgY2tfdGlja2V0X3BiIGNrX2FuZGVyc29uIGNrX3NwaW5sb2NrIGNrX2hjbGgKCmNoZWNrOiBhbGwKCS4vY2tfdGlja2V0ICQoQ09SRVMpIDEKCS4vY2tfbWNzICQoQ09SRVMpIDEKCS4vY2tfZGVjICQoQ09SRVMpIDEKCS4vY2tfY2FzICQoQ09SRVMpIDEKCS4vY2tfZmFzICQoQ09SRVMpIDEKCS4vY2tfY2xoICQoQ09SRVMpIDEKCS4vY2tfaGNsaCAkKENPUkVTKSAxCgkuL2xpbnV4X3NwaW5sb2NrICQoQ09SRVMpIDEKCS4vY2tfdGlja2V0X3BiICQoQ09SRVMpIDEKCS4vY2tfYW5kZXJzb24gJChDT1JFUykgMQoJLi9ja19zcGlubG9jayAkKENPUkVTKSAxCgpsaW51eF9zcGlubG9jazogbGludXhfc3BpbmxvY2suYwoJJChDQykgJChDRkxBR1MpIC1vIGxpbnV4X3NwaW5sb2NrIGxpbnV4X3NwaW5sb2NrLmMKCmNrX3NwaW5sb2NrOiBja19zcGlubG9jay5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfc3BpbmxvY2sgY2tfc3BpbmxvY2suYwoKY2tfdGlja2V0X3BiOiBja190aWNrZXRfcGIuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3RpY2tldF9wYiBja190aWNrZXRfcGIuYwoKY2tfY2xoOiBja19jbGguYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX2NsaCBja19jbGguYwoKY2tfaGNsaDogY2tfaGNsaC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfaGNsaCBja19oY2xoLmMKCmNrX2FuZGVyc29uOiBja19hbmRlcnNvbi5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfYW5kZXJzb24gY2tfYW5kZXJzb24uYwoKY2tfZmFzOiBja19mYXMuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX2ZhcyBja19mYXMuYwoKY2tfdGlja2V0OiBja190aWNrZXQuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3RpY2tldCBja190aWNrZXQuYwoKY2tfY2FzOiBja19jYXMuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX2NhcyBja19jYXMuYwoKY2tfbWNzOiBja19tY3MuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX21jcyBja19tY3MuYwoKY2tfZGVjOiBja19kZWMuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX2RlYyBja19kZWMuYwoKY2xlYW46CglybSAtcmYgY2tfdGlja2V0IGNrX21jcyBja19kZWMgY2tfY2FzIGNrX2ZhcyBja19jbGggbGludXhfc3BpbmxvY2sgY2tfdGlja2V0X3BiIFwKCQlja19hbmRlcnNvbiBja19zcGlubG9jayBja19oY2xoICouZFNZTSAqLmV4ZQoKaW5jbHVkZSAuLi8uLi8uLi9idWlsZC9yZWdyZXNzaW9ucy5idWlsZApDRkxBR1MrPSQoUFRIUkVBRF9DRkxBR1MpIC1EX0dOVV9TT1VSQ0UgLWxtCg==
+.PHONY: check clean
+
+all: ck_ticket ck_mcs ck_dec ck_cas ck_fas ck_clh linux_spinlock \
+     ck_ticket_pb ck_anderson ck_spinlock ck_hclh
+
+check: all
+	./ck_ticket $(CORES) 1
+	./ck_mcs $(CORES) 1
+	./ck_dec $(CORES) 1
+	./ck_cas $(CORES) 1
+	./ck_fas $(CORES) 1
+	./ck_clh $(CORES) 1
+	./ck_hclh $(CORES) 1
+	./linux_spinlock $(CORES) 1
+	./ck_ticket_pb $(CORES) 1
+	./ck_anderson $(CORES) 1
+	./ck_spinlock $(CORES) 1
+
+linux_spinlock: linux_spinlock.c
+	$(CC) $(CFLAGS) -o linux_spinlock linux_spinlock.c
+
+ck_spinlock: ck_spinlock.c
+	$(CC) $(CFLAGS) -o ck_spinlock ck_spinlock.c
+
+ck_ticket_pb: ck_ticket_pb.c
+	$(CC) $(CFLAGS) -o ck_ticket_pb ck_ticket_pb.c
+
+ck_clh: ck_clh.c
+	$(CC) $(CFLAGS) -o ck_clh ck_clh.c
+
+ck_hclh: ck_hclh.c
+	$(CC) $(CFLAGS) -o ck_hclh ck_hclh.c
+
+ck_anderson: ck_anderson.c
+	$(CC) $(CFLAGS) -o ck_anderson ck_anderson.c
+
+ck_fas: ck_fas.c
+	$(CC) $(CFLAGS) -o ck_fas ck_fas.c
+
+ck_ticket: ck_ticket.c
+	$(CC) $(CFLAGS) -o ck_ticket ck_ticket.c
+
+ck_cas: ck_cas.c
+	$(CC) $(CFLAGS) -o ck_cas ck_cas.c
+
+ck_mcs: ck_mcs.c
+	$(CC) $(CFLAGS) -o ck_mcs ck_mcs.c
+
+ck_dec: ck_dec.c
+	$(CC) $(CFLAGS) -o ck_dec ck_dec.c
+
+clean:
+	rm -rf ck_ticket ck_mcs ck_dec ck_cas ck_fas ck_clh linux_spinlock ck_ticket_pb \
+		ck_anderson ck_spinlock ck_hclh *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE -lm

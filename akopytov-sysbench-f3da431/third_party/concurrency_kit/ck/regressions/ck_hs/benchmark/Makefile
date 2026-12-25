@@ -1,1 +1,23 @@
-LlBIT05ZOiBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9c2VyaWFsIHBhcmFsbGVsX2J5dGVzdHJpbmcgcGFyYWxsZWxfYnl0ZXN0cmluZy5kZWxldGUgYXBwbHkKCmFsbDogJChPQkpFQ1RTKQoKc2VyaWFsOiBzZXJpYWwuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2hzLmggLi4vLi4vLi4vc3JjL2NrX2hzLmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBzZXJpYWwgc2VyaWFsLmMgLi4vLi4vLi4vc3JjL2NrX2hzLmMKCmFwcGx5OiBhcHBseS5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfaHMuaCAuLi8uLi8uLi9zcmMvY2tfaHMuYwoJJChDQykgJChDRkxBR1MpIC1vIGFwcGx5IGFwcGx5LmMgLi4vLi4vLi4vc3JjL2NrX2hzLmMKCnBhcmFsbGVsX2J5dGVzdHJpbmc6IHBhcmFsbGVsX2J5dGVzdHJpbmcuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2hzLmggLi4vLi4vLi4vc3JjL2NrX2hzLmMgLi4vLi4vLi4vc3JjL2NrX2Vwb2NoLmMKCSQoQ0MpICQoUFRIUkVBRF9DRkxBR1MpICQoQ0ZMQUdTKSAtbyBwYXJhbGxlbF9ieXRlc3RyaW5nIHBhcmFsbGVsX2J5dGVzdHJpbmcuYyAuLi8uLi8uLi9zcmMvY2tfaHMuYyAuLi8uLi8uLi9zcmMvY2tfZXBvY2guYwoKcGFyYWxsZWxfYnl0ZXN0cmluZy5kZWxldGU6IHBhcmFsbGVsX2J5dGVzdHJpbmcuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX2hzLmggLi4vLi4vLi4vc3JjL2NrX2hzLmMgLi4vLi4vLi4vc3JjL2NrX2Vwb2NoLmMKCSQoQ0MpICQoUFRIUkVBRF9DRkxBR1MpICQoQ0ZMQUdTKSAtREhTX0RFTEVURSAtbyBwYXJhbGxlbF9ieXRlc3RyaW5nLmRlbGV0ZSBwYXJhbGxlbF9ieXRlc3RyaW5nLmMgLi4vLi4vLi4vc3JjL2NrX2hzLmMgLi4vLi4vLi4vc3JjL2NrX2Vwb2NoLmMKCmNsZWFuOgoJcm0gLXJmICp+ICoubyAkKE9CSkVDVFMpICouZFNZTSAqLmV4ZQoKaW5jbHVkZSAuLi8uLi8uLi9idWlsZC9yZWdyZXNzaW9ucy5idWlsZApDRkxBR1MrPS1EX0dOVV9TT1VSQ0UK
+.PHONY: clean distribution
+
+OBJECTS=serial parallel_bytestring parallel_bytestring.delete apply
+
+all: $(OBJECTS)
+
+serial: serial.c ../../../include/ck_hs.h ../../../src/ck_hs.c
+	$(CC) $(CFLAGS) -o serial serial.c ../../../src/ck_hs.c
+
+apply: apply.c ../../../include/ck_hs.h ../../../src/ck_hs.c
+	$(CC) $(CFLAGS) -o apply apply.c ../../../src/ck_hs.c
+
+parallel_bytestring: parallel_bytestring.c ../../../include/ck_hs.h ../../../src/ck_hs.c ../../../src/ck_epoch.c
+	$(CC) $(PTHREAD_CFLAGS) $(CFLAGS) -o parallel_bytestring parallel_bytestring.c ../../../src/ck_hs.c ../../../src/ck_epoch.c
+
+parallel_bytestring.delete: parallel_bytestring.c ../../../include/ck_hs.h ../../../src/ck_hs.c ../../../src/ck_epoch.c
+	$(CC) $(PTHREAD_CFLAGS) $(CFLAGS) -DHS_DELETE -o parallel_bytestring.delete parallel_bytestring.c ../../../src/ck_hs.c ../../../src/ck_epoch.c
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=-D_GNU_SOURCE

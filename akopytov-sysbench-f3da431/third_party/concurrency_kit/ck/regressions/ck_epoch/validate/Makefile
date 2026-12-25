@@ -1,1 +1,42 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9Y2tfc3RhY2sgY2tfZXBvY2hfc3luY2hyb25pemUgY2tfZXBvY2hfcG9sbCBja19lcG9jaF9jYWxsIFwKCWNrX2Vwb2NoX3NlY3Rpb24gY2tfZXBvY2hfc2VjdGlvbl8yIHRvcnR1cmUKSEFMRj1gZXhwciAkKENPUkVTKSAvIDJgCgphbGw6ICQoT0JKRUNUUykKCmNoZWNrOiBhbGwKCS4vY2tfc3RhY2sgJChDT1JFUykgMQoJLi9ja19lcG9jaF9zeW5jaHJvbml6ZSAkKEhBTEYpICQoSEFMRikgMQoJLi9ja19lcG9jaF9wb2xsICQoQ09SRVMpIDEgMQoJLi9ja19lcG9jaF9zZWN0aW9uCgkuL2NrX2Vwb2NoX3NlY3Rpb25fMiAkKEhBTEYpICQoSEFMRikgMQoJLi90b3J0dXJlICQoSEFMRikgJChIQUxGKSAxCgpja19lcG9jaF9zeW5jaHJvbml6ZTogY2tfZXBvY2hfc3luY2hyb25pemUuYyAuLi8uLi8uLi9pbmNsdWRlL2NrX3N0YWNrLmggLi4vLi4vLi4vaW5jbHVkZS9ja19lcG9jaC5oIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfZXBvY2hfc3luY2hyb25pemUgY2tfZXBvY2hfc3luY2hyb25pemUuYyAuLi8uLi8uLi9zcmMvY2tfZXBvY2guYwoKY2tfZXBvY2hfcG9sbDogY2tfZXBvY2hfcG9sbC5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfc3RhY2suaCAuLi8uLi8uLi9pbmNsdWRlL2NrX2Vwb2NoLmggLi4vLi4vLi4vc3JjL2NrX2Vwb2NoLmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBja19lcG9jaF9wb2xsIGNrX2Vwb2NoX3BvbGwuYyAuLi8uLi8uLi9zcmMvY2tfZXBvY2guYwoKdG9ydHVyZTogdG9ydHVyZS5jIC4uLy4uLy4uL2luY2x1ZGUvY2tfZXBvY2guaCAuLi8uLi8uLi9zcmMvY2tfZXBvY2guYwoJJChDQykgJChDRkxBR1MpIC1vIHRvcnR1cmUgdG9ydHVyZS5jIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgpja19lcG9jaF9zZWN0aW9uOiBja19lcG9jaF9zZWN0aW9uLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19lcG9jaC5oIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfZXBvY2hfc2VjdGlvbiBja19lcG9jaF9zZWN0aW9uLmMgLi4vLi4vLi4vc3JjL2NrX2Vwb2NoLmMKCmNrX2Vwb2NoX3NlY3Rpb25fMjogY2tfZXBvY2hfc2VjdGlvbl8yLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19lcG9jaC5oIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfZXBvY2hfc2VjdGlvbl8yIGNrX2Vwb2NoX3NlY3Rpb25fMi5jIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgpja19lcG9jaF9jYWxsOiBja19lcG9jaF9jYWxsLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19zdGFjay5oIC4uLy4uLy4uL2luY2x1ZGUvY2tfZXBvY2guaCAuLi8uLi8uLi9zcmMvY2tfZXBvY2guYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX2Vwb2NoX2NhbGwgY2tfZXBvY2hfY2FsbC5jIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgpja19zdGFjazogY2tfc3RhY2suYyAuLi8uLi8uLi9pbmNsdWRlL2NrX3N0YWNrLmggLi4vLi4vLi4vaW5jbHVkZS9ja19lcG9jaC5oIC4uLy4uLy4uL3NyYy9ja19lcG9jaC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfc3RhY2sgY2tfc3RhY2suYyAuLi8uLi8uLi9zcmMvY2tfZXBvY2guYwoKY2xlYW46CglybSAtcmYgKn4gKi5vICQoT0JKRUNUUykgKi5kU1lNICouZXhlCgppbmNsdWRlIC4uLy4uLy4uL2J1aWxkL3JlZ3Jlc3Npb25zLmJ1aWxkCkNGTEFHUys9JChQVEhSRUFEX0NGTEFHUykgLURfR05VX1NPVVJDRQo=
+.PHONY: check clean distribution
+
+OBJECTS=ck_stack ck_epoch_synchronize ck_epoch_poll ck_epoch_call \
+	ck_epoch_section ck_epoch_section_2 torture
+HALF=`expr $(CORES) / 2`
+
+all: $(OBJECTS)
+
+check: all
+	./ck_stack $(CORES) 1
+	./ck_epoch_synchronize $(HALF) $(HALF) 1
+	./ck_epoch_poll $(CORES) 1 1
+	./ck_epoch_section
+	./ck_epoch_section_2 $(HALF) $(HALF) 1
+	./torture $(HALF) $(HALF) 1
+
+ck_epoch_synchronize: ck_epoch_synchronize.c ../../../include/ck_stack.h ../../../include/ck_epoch.h ../../../src/ck_epoch.c
+	$(CC) $(CFLAGS) -o ck_epoch_synchronize ck_epoch_synchronize.c ../../../src/ck_epoch.c
+
+ck_epoch_poll: ck_epoch_poll.c ../../../include/ck_stack.h ../../../include/ck_epoch.h ../../../src/ck_epoch.c
+	$(CC) $(CFLAGS) -o ck_epoch_poll ck_epoch_poll.c ../../../src/ck_epoch.c
+
+torture: torture.c ../../../include/ck_epoch.h ../../../src/ck_epoch.c
+	$(CC) $(CFLAGS) -o torture torture.c ../../../src/ck_epoch.c
+
+ck_epoch_section: ck_epoch_section.c ../../../include/ck_epoch.h ../../../src/ck_epoch.c
+	$(CC) $(CFLAGS) -o ck_epoch_section ck_epoch_section.c ../../../src/ck_epoch.c
+
+ck_epoch_section_2: ck_epoch_section_2.c ../../../include/ck_epoch.h ../../../src/ck_epoch.c
+	$(CC) $(CFLAGS) -o ck_epoch_section_2 ck_epoch_section_2.c ../../../src/ck_epoch.c
+
+ck_epoch_call: ck_epoch_call.c ../../../include/ck_stack.h ../../../include/ck_epoch.h ../../../src/ck_epoch.c
+	$(CC) $(CFLAGS) -o ck_epoch_call ck_epoch_call.c ../../../src/ck_epoch.c
+
+ck_stack: ck_stack.c ../../../include/ck_stack.h ../../../include/ck_epoch.h ../../../src/ck_epoch.c
+	$(CC) $(CFLAGS) -o ck_stack ck_stack.c ../../../src/ck_epoch.c
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

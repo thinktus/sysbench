@@ -1,1 +1,84 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9Y2tfcHJfY2FzIGNrX3ByX2ZhYSBja19wcl9pbmMgY2tfcHJfZGVjIGNrX3ByX2J0cyBcCglja19wcl9idHIgY2tfcHJfYnRjIGNrX3ByX2xvYWQgY2tfcHJfc3RvcmUgCSAgXAoJY2tfcHJfYW5kIGNrX3ByX29yIGNrX3ByX3hvciBja19wcl9hZGQgY2tfcHJfc3ViICBcCglja19wcl9mYXMgY2tfcHJfYmluIGNrX3ByX2J0eCBja19wcl9mYXggY2tfcHJfbgkgIFwKCWNrX3ByX3VuYXJ5CgphbGw6ICQoT0JKRUNUUykKCmNoZWNrOiBhbGwKCWZvciBkIGluICQoT0JKRUNUUykgOyBkbyAgICAgICAgXAoJCWVjaG8gJCRkOwkJXAoJCS4vJCRkIHx8IGV4aXQgMTsgICAgIAlcCglkb25lOwoKY2tfcHJfY2FzOiBja19wcl9jYXMuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2NhcyBja19wcl9jYXMuYwoKY2tfcHJfaW5jOiBja19wcl9pbmMuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2luYyBja19wcl9pbmMuYwoKY2tfcHJfZGVjOiBja19wcl9kZWMuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2RlYyBja19wcl9kZWMuYwoKY2tfcHJfZmFhOiBja19wcl9mYWEuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2ZhYSBja19wcl9mYWEuYwoKY2tfcHJfYnRjOiBja19wcl9idGMuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2J0YyBja19wcl9idGMuYwoKY2tfcHJfYnRyOiBja19wcl9idHIuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2J0ciBja19wcl9idHIuYwoKY2tfcHJfYnRzOiBja19wcl9idHMuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2J0cyBja19wcl9idHMuYwoKY2tfcHJfbG9hZDogY2tfcHJfbG9hZC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfbG9hZCBja19wcl9sb2FkLmMKCmNrX3ByX3N0b3JlOiBja19wcl9zdG9yZS5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfc3RvcmUgY2tfcHJfc3RvcmUuYwoKY2tfcHJfYW5kOiBja19wcl9hbmQuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX2FuZCBja19wcl9hbmQuYwoKY2tfcHJfb3I6IGNrX3ByX29yLmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBja19wcl9vciBja19wcl9vci5jCgpja19wcl94b3I6IGNrX3ByX3hvci5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfeG9yIGNrX3ByX3hvci5jCgpja19wcl9hZGQ6IGNrX3ByX2FkZC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfYWRkIGNrX3ByX2FkZC5jCgpja19wcl9zdWI6IGNrX3ByX3N1Yi5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfc3ViIGNrX3ByX3N1Yi5jCgpja19wcl9mYXM6IGNrX3ByX2Zhcy5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfcHJfZmFzIGNrX3ByX2Zhcy5jCgpja190cDogY2tfdHAuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3RwIGNrX3RwLmMKCmNrX3ByX2JpbjogY2tfcHJfYmluLmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBja19wcl9iaW4gY2tfcHJfYmluLmMKCmNrX3ByX2J0eDogY2tfcHJfYnR4LmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBja19wcl9idHggY2tfcHJfYnR4LmMKCmNrX3ByX2ZheDogY2tfcHJfZmF4LmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyBja19wcl9mYXggY2tfcHJfZmF4LmMKCmNrX3ByX246IGNrX3ByX24uYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX24gY2tfcHJfbi5jCgpja19wcl91bmFyeTogY2tfcHJfdW5hcnkuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3ByX3VuYXJ5IGNrX3ByX3VuYXJ5LmMKCmNsZWFuOgoJcm0gLXJmICp+ICoubyAkKE9CSkVDVFMpICouZFNZTSAqLmV4ZQoKaW5jbHVkZSAuLi8uLi8uLi9idWlsZC9yZWdyZXNzaW9ucy5idWlsZApDRkxBR1MrPS1EX0dOVV9TT1VSQ0UK
+.PHONY: check clean distribution
+
+OBJECTS=ck_pr_cas ck_pr_faa ck_pr_inc ck_pr_dec ck_pr_bts \
+	ck_pr_btr ck_pr_btc ck_pr_load ck_pr_store 	  \
+	ck_pr_and ck_pr_or ck_pr_xor ck_pr_add ck_pr_sub  \
+	ck_pr_fas ck_pr_bin ck_pr_btx ck_pr_fax ck_pr_n	  \
+	ck_pr_unary
+
+all: $(OBJECTS)
+
+check: all
+	for d in $(OBJECTS) ; do        \
+		echo $$d;		\
+		./$$d || exit 1;     	\
+	done;
+
+ck_pr_cas: ck_pr_cas.c
+	$(CC) $(CFLAGS) -o ck_pr_cas ck_pr_cas.c
+
+ck_pr_inc: ck_pr_inc.c
+	$(CC) $(CFLAGS) -o ck_pr_inc ck_pr_inc.c
+
+ck_pr_dec: ck_pr_dec.c
+	$(CC) $(CFLAGS) -o ck_pr_dec ck_pr_dec.c
+
+ck_pr_faa: ck_pr_faa.c
+	$(CC) $(CFLAGS) -o ck_pr_faa ck_pr_faa.c
+
+ck_pr_btc: ck_pr_btc.c
+	$(CC) $(CFLAGS) -o ck_pr_btc ck_pr_btc.c
+
+ck_pr_btr: ck_pr_btr.c
+	$(CC) $(CFLAGS) -o ck_pr_btr ck_pr_btr.c
+
+ck_pr_bts: ck_pr_bts.c
+	$(CC) $(CFLAGS) -o ck_pr_bts ck_pr_bts.c
+
+ck_pr_load: ck_pr_load.c
+	$(CC) $(CFLAGS) -o ck_pr_load ck_pr_load.c
+
+ck_pr_store: ck_pr_store.c
+	$(CC) $(CFLAGS) -o ck_pr_store ck_pr_store.c
+
+ck_pr_and: ck_pr_and.c
+	$(CC) $(CFLAGS) -o ck_pr_and ck_pr_and.c
+
+ck_pr_or: ck_pr_or.c
+	$(CC) $(CFLAGS) -o ck_pr_or ck_pr_or.c
+
+ck_pr_xor: ck_pr_xor.c
+	$(CC) $(CFLAGS) -o ck_pr_xor ck_pr_xor.c
+
+ck_pr_add: ck_pr_add.c
+	$(CC) $(CFLAGS) -o ck_pr_add ck_pr_add.c
+
+ck_pr_sub: ck_pr_sub.c
+	$(CC) $(CFLAGS) -o ck_pr_sub ck_pr_sub.c
+
+ck_pr_fas: ck_pr_fas.c
+	$(CC) $(CFLAGS) -o ck_pr_fas ck_pr_fas.c
+
+ck_tp: ck_tp.c
+	$(CC) $(CFLAGS) -o ck_tp ck_tp.c
+
+ck_pr_bin: ck_pr_bin.c
+	$(CC) $(CFLAGS) -o ck_pr_bin ck_pr_bin.c
+
+ck_pr_btx: ck_pr_btx.c
+	$(CC) $(CFLAGS) -o ck_pr_btx ck_pr_btx.c
+
+ck_pr_fax: ck_pr_fax.c
+	$(CC) $(CFLAGS) -o ck_pr_fax ck_pr_fax.c
+
+ck_pr_n: ck_pr_n.c
+	$(CC) $(CFLAGS) -o ck_pr_n ck_pr_n.c
+
+ck_pr_unary: ck_pr_unary.c
+	$(CC) $(CFLAGS) -o ck_pr_unary ck_pr_unary.c
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=-D_GNU_SOURCE

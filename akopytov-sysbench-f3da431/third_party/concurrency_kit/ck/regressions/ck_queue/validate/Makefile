@@ -1,1 +1,26 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCkhFQURFUj0uLi8uLi8uLi9pbmNsdWRlL2NrX3F1ZXVlLmgKT0JKRUNUUz1ja19saXN0IGNrX3NsaXN0IGNrX3N0YWlscQoKYWxsOiAkKE9CSkVDVFMpCgpjaGVjazogYWxsCgkuL2NrX2xpc3QgJChDT1JFUykgNQoJLi9ja19zbGlzdCAkKENPUkVTKSA1CgkuL2NrX3N0YWlscSAkKENPUkVTKSAxMDAwMDAwCgpja19saXN0OiAkKEhFQURFUikgY2tfbGlzdC5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfbGlzdCBja19saXN0LmMKCmNrX3NsaXN0OiAkKEhFQURFUikgY2tfc2xpc3QuYwoJJChDQykgJChDRkxBR1MpIC1vIGNrX3NsaXN0IGNrX3NsaXN0LmMKCmNrX3N0YWlscTogJChIRUFERVIpIGNrX3N0YWlscS5jCgkkKENDKSAkKENGTEFHUykgLW8gY2tfc3RhaWxxIGNrX3N0YWlscS5jCgpjbGVhbjoKCXJtIC1yZiAqfiAqLm8gJChPQkpFQ1RTKSAqLmRTWU0gKi5leGUKCmluY2x1ZGUgLi4vLi4vLi4vYnVpbGQvcmVncmVzc2lvbnMuYnVpbGQKQ0ZMQUdTKz0kKFBUSFJFQURfQ0ZMQUdTKSAtRF9HTlVfU09VUkNFCg==
+.PHONY: check clean distribution
+
+HEADER=../../../include/ck_queue.h
+OBJECTS=ck_list ck_slist ck_stailq
+
+all: $(OBJECTS)
+
+check: all
+	./ck_list $(CORES) 5
+	./ck_slist $(CORES) 5
+	./ck_stailq $(CORES) 1000000
+
+ck_list: $(HEADER) ck_list.c
+	$(CC) $(CFLAGS) -o ck_list ck_list.c
+
+ck_slist: $(HEADER) ck_slist.c
+	$(CC) $(CFLAGS) -o ck_slist ck_slist.c
+
+ck_stailq: $(HEADER) ck_stailq.c
+	$(CC) $(CFLAGS) -o ck_stailq ck_stailq.c
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE

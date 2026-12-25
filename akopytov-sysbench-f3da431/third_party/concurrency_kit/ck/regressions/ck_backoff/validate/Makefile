@@ -1,1 +1,15 @@
-LlBIT05ZOiBjaGVjayBjbGVhbgoKYWxsOiB2YWxpZGF0ZQoKdmFsaWRhdGU6IHZhbGlkYXRlLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19iYWNrb2ZmLmgKCSQoQ0MpICQoQ0ZMQUdTKSAtbyB2YWxpZGF0ZSB2YWxpZGF0ZS5jCgpjaGVjazogYWxsCgkuL3ZhbGlkYXRlCgpjbGVhbjoKCXJtIC1yZiB2YWxpZGF0ZSAqLmRTWU0gKi5leGUKCmluY2x1ZGUgLi4vLi4vLi4vYnVpbGQvcmVncmVzc2lvbnMuYnVpbGQKQ0ZMQUdTKz0tRF9HTlVfU09VUkNFCg==
+.PHONY: check clean
+
+all: validate
+
+validate: validate.c ../../../include/ck_backoff.h
+	$(CC) $(CFLAGS) -o validate validate.c
+
+check: all
+	./validate
+
+clean:
+	rm -rf validate *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=-D_GNU_SOURCE

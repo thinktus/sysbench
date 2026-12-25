@@ -1,1 +1,38 @@
-Q09WRVJBR0U9Y292ZXJhZ2UKUFJFRklYPS91c3IvbG9jYWwKZXhwb3J0IFBSRUZJWApQWVRIT049cHl0aG9uCgphbGw6IGJ1aWxkCgpidWlsZDoKCSQoUFlUSE9OKSBzZXR1cC5weSBidWlsZAoKY2hlY2s6IHRlc3QKCmNsZWFuOgoJLSQoUFlUSE9OKSBzZXR1cC5weSBjbGVhbiAtLWFsbAoJZmluZCAuIC1ub3QgXCggLXBhdGggJyovLmhnLyonIC1vIC1wYXRoICcqLy5naXQvKicgXCkgXAoJCVwoIC1uYW1lICcqLnB5W2Nkb10nIC1vIC1uYW1lICcqLmVycicgLW8gXAoJCS1uYW1lICcqLGNvdmVyJyAtbyAtbmFtZSBfX3B5Y2FjaGVfXyBcKSAtcHJ1bmUgXAoJCS1leGVjIHJtIC1yZiAne30nICc7JwoJcm0gLXJmIGRpc3QgYnVpbGQgaHRtbGNvdgoJcm0gLWYgTUFOSUZFU1QgLmNvdmVyYWdlIGNyYW0ueG1sCgpkaXN0OgoJVEFSX09QVElPTlM9Ii0tb3duZXI9cm9vdCAtLWdyb3VwPXJvb3QgLS1tb2RlPXUrdyxnby13LGErclgtcyIgXAoJCSQoUFlUSE9OKSBzZXR1cC5weSAtcSBzZGlzdAoKaW5zdGFsbDogYnVpbGQKCSQoUFlUSE9OKSBzZXR1cC5weSBpbnN0YWxsIC0tcHJlZml4PSIkKFBSRUZJWCkiIC0tZm9yY2UKCnF1aWNrdGVzdDoKCVBZVEhPTj0kKFBZVEhPTikgUFlUSE9OUEFUSD1gcHdkYCBzY3JpcHRzL2NyYW0gJChURVNUT1BUUykgdGVzdHMKCnRlc3Q6CgkkKENPVkVSQUdFKSBlcmFzZQoJQ09WRVJBR0U9JChDT1ZFUkFHRSkgUFlUSE9OPSQoUFlUSE9OKSBQWVRIT05QQVRIPWBwd2RgIHNjcmlwdHMvY3JhbSBcCgkJJChURVNUT1BUUykgdGVzdHMKCSQoQ09WRVJBR0UpIHJlcG9ydCAtLWZhaWwtdW5kZXI9MTAwCgouUEhPTlk6IGFsbCBidWlsZCBjaGVjayBjbGVhbiBpbnN0YWxsIGRpc3QgcXVpY2t0ZXN0IHRlc3QK
+COVERAGE=coverage
+PREFIX=/usr/local
+export PREFIX
+PYTHON=python
+
+all: build
+
+build:
+	$(PYTHON) setup.py build
+
+check: test
+
+clean:
+	-$(PYTHON) setup.py clean --all
+	find . -not \( -path '*/.hg/*' -o -path '*/.git/*' \) \
+		\( -name '*.py[cdo]' -o -name '*.err' -o \
+		-name '*,cover' -o -name __pycache__ \) -prune \
+		-exec rm -rf '{}' ';'
+	rm -rf dist build htmlcov
+	rm -f MANIFEST .coverage cram.xml
+
+dist:
+	TAR_OPTIONS="--owner=root --group=root --mode=u+w,go-w,a+rX-s" \
+		$(PYTHON) setup.py -q sdist
+
+install: build
+	$(PYTHON) setup.py install --prefix="$(PREFIX)" --force
+
+quicktest:
+	PYTHON=$(PYTHON) PYTHONPATH=`pwd` scripts/cram $(TESTOPTS) tests
+
+test:
+	$(COVERAGE) erase
+	COVERAGE=$(COVERAGE) PYTHON=$(PYTHON) PYTHONPATH=`pwd` scripts/cram \
+		$(TESTOPTS) tests
+	$(COVERAGE) report --fail-under=100
+
+.PHONY: all build check clean install dist quicktest test

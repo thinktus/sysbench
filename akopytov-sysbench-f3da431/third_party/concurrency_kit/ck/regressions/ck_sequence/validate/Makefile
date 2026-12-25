@@ -1,1 +1,17 @@
-LlBIT05ZOiBjaGVjayBjbGVhbiBkaXN0cmlidXRpb24KCk9CSkVDVFM9Y2tfc2VxdWVuY2UKCmFsbDogJChPQkpFQ1RTKQoKY2tfc2VxdWVuY2U6IGNrX3NlcXVlbmNlLmMgLi4vLi4vLi4vaW5jbHVkZS9ja19zZXF1ZW5jZS5oCgkkKENDKSAkKENGTEFHUykgLW8gY2tfc2VxdWVuY2UgY2tfc2VxdWVuY2UuYwoKY2hlY2s6IGFsbAoJLi9ja19zZXF1ZW5jZSAkKENPUkVTKSAxCgpjbGVhbjoKCXJtIC1yZiAqfiAqLm8gJChPQkpFQ1RTKSAqLmRTWU0gKi5leGUKCmluY2x1ZGUgLi4vLi4vLi4vYnVpbGQvcmVncmVzc2lvbnMuYnVpbGQKQ0ZMQUdTKz0kKFBUSFJFQURfQ0ZMQUdTKSAtRF9HTlVfU09VUkNFCg==
+.PHONY: check clean distribution
+
+OBJECTS=ck_sequence
+
+all: $(OBJECTS)
+
+ck_sequence: ck_sequence.c ../../../include/ck_sequence.h
+	$(CC) $(CFLAGS) -o ck_sequence ck_sequence.c
+
+check: all
+	./ck_sequence $(CORES) 1
+
+clean:
+	rm -rf *~ *.o $(OBJECTS) *.dSYM *.exe
+
+include ../../../build/regressions.build
+CFLAGS+=$(PTHREAD_CFLAGS) -D_GNU_SOURCE
